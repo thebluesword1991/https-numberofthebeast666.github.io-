@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>666 System - Calculating the Number of the Beast</title>
+    <meta name="description" content="Revolutionary 666 calculation system">
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Rajdhani:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div id="age-gate" class="age-gate active">
+        <div class="age-gate-content">
+            <h1>🔞 AGE VERIFICATION</h1>
+            <div class="age-number">666</div>
+            <p>This platform is for adults 18+ only</p>
+            <div class="age-buttons">
+                <button class="btn btn-primary" onclick="verifyAge(true)">YES, I AM 18+</button>
+                <button class="btn btn-secondary" onclick="verifyAge(false)">NO, EXIT</button>
+            </div>
+        </div>
+    </div>
+    <div id="main-platform" class="hidden">
+        <header class="main-header">
+            <div class="container">
+                <div class="logo">
+                    <span class="logo-number">666</span>
+                    <span class="logo-text">SYSTEM</span>
+                </div>
+                <nav class="main-nav">
+                    <a href="#home" class="nav-link active">HOME</a>
+                    <a href="#calculate" class="nav-link">CALCULATE</a>
+                    <a href="#ai" class="nav-link">AI</a>
+                    <a href="#bible" class="nav-link">BIBLE</a>
+                </nav>
+            </div>
+        </header>
+        <section id="home" class="hero-section">
+            <div class="container">
+                <h1 class="hero-title">
+                    <span class="title-line">CALCULATING THE</span>
+                    <span class="title-line">NUMBER OF THE BEAST</span>
+                    <span class="title-number">666</span>
+                </h1>
+                <p class="hero-description">Revolutionary intelligence platform with 500+ analytical layers</p>
+                <button class="btn btn-primary" onclick="scrollTo('calculate')">START CALCULATING</button>
+            </div>
+        </section>
+        <section id="calculate" class="section">
+            <div class="container">
+                <h2 class="section-title">LIVE CALCULATION</h2>
+                <div class="calc-display">
+                    <div class="calc-content" id="calc-content">
+                        <p>Click CALCULATE to begin...</p>
+                    </div>
+                    <button class="btn btn-primary" onclick="calculate()">CALCULATE</button>
+                </div>
+            </div>
+        </section>
+        <section id="ai" class="section">
+            <div class="container">
+                <h2 class="section-title">AI ASSISTANT</h2>
+                <div class="ai-chat">
+                    <div class="ai-messages" id="ai-messages">
+                        <div class="ai-message"><strong>AI:</strong> Hello! Ask me anything about 666, the Bible, or calculations.</div>
+                    </div>
+                    <div class="ai-input-area">
+                        <input type="text" id="ai-input" placeholder="Ask me anything...">
+                        <button class="btn btn-primary" onclick="sendAI()">SEND</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section id="bible" class="section">
+            <div class="container">
+                <h2 class="section-title">HOLY BIBLE (KJV)</h2>
+                <p style="text-align:center;">Complete King James Version - All 66 Books</p>
+                <div class="bible-search">
+                    <input type="text" id="bible-search" placeholder="Search Bible (e.g., John 3:16)">
+                    <button class="btn btn-primary" onclick="searchBible()">SEARCH</button>
+                </div>
+                <div id="bible-result"></div>
+            </div>
+        </section>
+        <footer class="footer">
+            <div class="container">
+                <p>&copy; 2024 666 System. All rights reserved.</p>
+                <p>18+ Adult Platform | Educational & Research Purposes</p>
+            </div>
+        </footer>
+    </div>
+    <script src="app.js"></script>
+</body>
+</html>
+
